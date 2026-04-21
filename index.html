@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Zayan Places">
+<title>Zayan's Weekend Places</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf7f2;
+    --card: #ffffff;
+    --accent: #e8601c;
+    --accent2: #2d6a4f;
+    --text: #1a1a1a;
+    --muted: #888;
+    --border: #ece8e0;
+    --done-bg: #f0f7f4;
+    --done-text: #2d6a4f;
+    --tag-indoor: #e8f0fe;
+    --tag-outdoor: #e6f4ea;
+    --tag-both: #fef3e2;
+    --radius: 14px;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding-bottom: calc(80px + var(--safe-bottom));
+  }
+
+  /* HEADER */
+  .header {
+    background: var(--text);
+    color: #fff;
+    padding: calc(var(--safe-top) + 18px) 20px 18px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  .header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: -0.3px;
+  }
+  .header h1 span { color: var(--accent); font-style: italic; }
+  .count-pill {
+    background: var(--accent);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+  }
+
+  /* SEARCH + FILTER BAR */
+  .controls {
+    display: flex;
+    gap: 8px;
+  }
+  .search-wrap {
+    flex: 1;
+    position: relative;
+  }
+  .search-wrap input {
+    width: 100%;
+    padding: 9px 12px 9px 34px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+  }
+  .search-wrap input::placeholder { color: rgba(255,255,255,0.45); }
+  .search-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.5;
+    font-size: 14px;
+  }
+  .filter-btn {
+    background: rgba(255,255,255,0.12);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    padding: 9px 13px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    transition: background 0.2s;
+  }
+  .filter-btn.active { background: var(--accent); }
+
+  /* FILTER CHIPS */
+  .chips-bar {
+    background: var(--text);
+    padding: 0 16px 12px;
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .chips-bar::-webkit-scrollbar { display: none; }
+  .chip {
+    background: rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.75);
+    border: none;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.15s;
+    flex-shrink: 0;
+  }
+  .chip.active { background: var(--accent); color: #fff; }
+
+  /* SECTION HEADERS */
+  .section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 18px 16px 8px;
+  }
+
+  /* PLACE CARDS */
+  .card {
+    background: var(--card);
+    margin: 0 12px 8px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .card:active { transform: scale(0.98); }
+  .card.done { background: var(--done-bg); border-color: #c8e6d4; }
+  .card-inner {
+    padding: 13px 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+  }
+  .check-circle {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    flex-shrink: 0;
+    margin-top: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #fff;
+  }
+  .card.done .check-circle {
+    background: var(--accent2);
+    border-color: var(--accent2);
+  }
+  .check-circle svg { display: none; }
+  .card.done .check-circle svg { display: block; }
+
+  .card-body { flex: 1; min-width: 0; }
+  .card-name {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 5px;
+    color: var(--text);
+  }
+  .card.done .card-name { color: var(--done-text); }
+
+  .card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 4px;
+  }
+  .tag {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 6px;
+    letter-spacing: 0.2px;
+  }
+  .tag.bay { background: #f0eaff; color: #5b35b5; }
+  .tag.city { background: #fef3c7; color: #92400e; }
+  .tag.indoor { background: var(--tag-indoor); color: #1a56db; }
+  .tag.outdoor { background: var(--tag-outdoor); color: #166534; }
+  .tag.both { background: var(--tag-both); color: #92400e; }
+  .tag.category { background: #f3f4f6; color: #374151; }
+
+  .card-notes {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.4;
+    margin-top: 3px;
+  }
+  .card-know {
+    font-size: 11px;
+    color: var(--accent);
+    font-weight: 500;
+    margin-top: 4px;
+    line-height: 1.4;
+  }
+  .card-know.green { color: var(--accent2); }
+
+  /* ADD BUTTON */
+  .fab {
+    position: fixed;
+    bottom: calc(20px + var(--safe-bottom));
+    right: 20px;
+    background: var(--accent);
+    color: #fff;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(232,96,28,0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .fab:active { transform: scale(0.93); box-shadow: 0 2px 10px rgba(232,96,28,0.3); }
+
+  /* MODAL */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 300;
+    display: none;
+    align-items: flex-end;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal {
+    background: var(--bg);
+    border-radius: 24px 24px 0 0;
+    padding: 0 0 calc(20px + var(--safe-bottom));
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: slideUp 0.3s cubic-bezier(0.34,1.56,0.64,1);
+  }
+  @keyframes slideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+  }
+  .modal-handle {
+    width: 40px;
+    height: 4px;
+    background: #ddd;
+    border-radius: 2px;
+    margin: 14px auto 20px;
+  }
+  .modal-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    padding: 0 20px 20px;
+    border-bottom: 1px solid var(--border);
+  }
+  .form-body { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+  .form-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    background: #fff;
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus { border-color: var(--accent); }
+  .form-group textarea { resize: none; height: 70px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .btn-add {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+    cursor: pointer;
+    margin-top: 4px;
+    transition: opacity 0.2s;
+  }
+  .btn-add:active { opacity: 0.85; }
+
+  /* EMPTY STATE */
+  .empty {
+    text-align: center;
+    padding: 60px 30px;
+    color: var(--muted);
+  }
+  .empty-icon { font-size: 40px; margin-bottom: 12px; }
+  .empty p { font-size: 15px; }
+
+  /* STATS BAR */
+  .stats {
+    display: flex;
+    gap: 0;
+    margin: 12px 12px 0;
+    background: var(--card);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .stat {
+    flex: 1;
+    text-align: center;
+    padding: 10px 6px;
+    border-right: 1px solid var(--border);
+  }
+  .stat:last-child { border-right: none; }
+  .stat-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    color: var(--text);
+  }
+  .stat-label { font-size: 10px; color: var(--muted); margin-top: 1px; font-weight: 500; }
+
+  .no-results { padding: 40px 20px; text-align: center; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-top">
+    <h1>Zayan's <span>Places</span></h1>
+    <span class="count-pill" id="visibleCount">0 places</span>
+  </div>
+  <div class="controls">
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchInput" placeholder="Search places…" oninput="applyFilters()">
+    </div>
+    <button class="filter-btn" id="doneToggle" onclick="toggleDone()">✅ Done</button>
+  </div>
+</div>
+
+<div class="chips-bar" id="chipsBar"></div>
+
+<div id="statsBar" class="stats">
+  <div class="stat"><div class="stat-num" id="statTotal">0</div><div class="stat-label">Total</div></div>
+  <div class="stat"><div class="stat-num" id="statDone">0</div><div class="stat-label">Visited</div></div>
+  <div class="stat"><div class="stat-num" id="statLeft">0</div><div class="stat-label">To Go</div></div>
+  <div class="stat"><div class="stat-num" id="statBays">0</div><div class="stat-label">Areas</div></div>
+</div>
+
+<div id="listContainer"></div>
+
+<button class="fab" onclick="openModal()">＋</button>
+
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-title">Add a Place</div>
+    <div class="form-body">
+      <div class="form-group">
+        <label>Place Name *</label>
+        <input type="text" id="fName" placeholder="e.g. Tilden Park">
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>City</label>
+          <input type="text" id="fCity" placeholder="e.g. Berkeley">
+        </div>
+        <div class="form-group">
+          <label>Side of Bay</label>
+          <select id="fBay">
+            <option value="">— Select —</option>
+            <option>East Bay</option>
+            <option>Peninsula</option>
+            <option>South Bay</option>
+            <option>North Bay</option>
+            <option>North Peninsula</option>
+            <option>SF</option>
+            <option>Tri-Valley</option>
+            <option>Sacramento</option>
+            <option>Half Moon Bay</option>
+            <option>Carmel</option>
+            <option>South</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Category</label>
+          <select id="fCategory">
+            <option value="">— Select —</option>
+            <option>Park</option>
+            <option>Playground</option>
+            <option>Museum</option>
+            <option>Play Area</option>
+            <option>Farm</option>
+            <option>Zoo</option>
+            <option>Library</option>
+            <option>Trail/Farm</option>
+            <option>Amusement</option>
+            <option>Pool</option>
+            <option>Waterpark</option>
+            <option>Food</option>
+            <option>Café</option>
+            <option>Train</option>
+            <option>Sensory Play</option>
+            <option>Ice Skating</option>
+            <option>Gymnastics</option>
+            <option>Market</option>
+            <option>Festival</option>
+            <option>Aquarium</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Indoor/Outdoor</label>
+          <select id="fIO">
+            <option value="">— Select —</option>
+            <option>Indoor</option>
+            <option>Outdoor</option>
+            <option>Both</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Notes</label>
+        <textarea id="fNotes" placeholder="Any details…"></textarea>
+      </div>
+      <div class="form-group">
+        <label>Things to Know</label>
+        <input type="text" id="fKnow" placeholder="e.g. Call ahead, seasonal">
+      </div>
+      <button class="btn-add" onclick="addPlace()">Add Place</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const STORAGE_KEY = 'zayan_places_v1';
+
+const initialData = [
+  {id:1,name:"Fox & Kit Coffee Shop",city:"San Rafael",bay:"North Bay",category:"Café",io:"Indoor",notes:"Indoor coffee shop — check specific timings before visiting",know:"",done:false},
+  {id:2,name:"Spring Lake Water Park",city:"Santa Rosa",bay:"North Bay",category:"Waterpark",io:"Outdoor",notes:"Summer only",know:"",done:false},
+  {id:3,name:"Marine Mammal Center",city:"Sausalito",bay:"North Bay",category:"Museum",io:"Outdoor",notes:"",know:"",done:false},
+  {id:4,name:"Sonoma Children's Museum",city:"Sonoma",bay:"North Bay",category:"Museum",io:"Both",notes:"Small indoor, great outdoor",know:"Take change of clothes, boots and change of shoes",done:true},
+  {id:5,name:"Sonoma Train Town Railroad",city:"Sonoma",bay:"North Bay",category:"Train",io:"Outdoor",notes:"",know:"",done:true},
+  {id:6,name:"Walnut on Ice",city:"",bay:"North Peninsula",category:"Ice Skating",io:"Indoor",notes:"",know:"",done:false},
+  {id:7,name:"Encore Gymnastics",city:"",bay:"North Peninsula",category:"Gymnastics",io:"Indoor",notes:"",know:"",done:false},
+  {id:8,name:"My Lileighpad Sensory Play",city:"",bay:"North Peninsula",category:"Sensory Play",io:"Indoor",notes:"Check timings on website before visiting",know:"Weekdays only",done:true},
+  {id:9,name:"Clayton Farms",city:"",bay:"North Peninsula",category:"Farm",io:"Outdoor",notes:"Call ahead before visiting",know:"Call ahead",done:false},
+  {id:10,name:"Delloso Farms",city:"",bay:"North Peninsula",category:"Farm",io:"Outdoor",notes:"October seasonal",know:"",done:false},
+  {id:11,name:"Pronzini Farms",city:"",bay:"North Peninsula",category:"Farm",io:"Outdoor",notes:"October seasonal",know:"",done:false},
+  {id:12,name:"Bayfront Park",city:"Burlingame",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"Plane landing views",know:"",done:true},
+  {id:13,name:"Tortoise Ranch",city:"Campbell",bay:"Peninsula",category:"Farm",io:"Outdoor",notes:"Need to be at least 5 years old",know:"Call ahead; up to 5 yrs old",done:false},
+  {id:14,name:"Cupertino Library",city:"Cupertino",bay:"Peninsula",category:"Library",io:"Indoor",notes:"New indoor play area",know:"",done:false},
+  {id:15,name:"Jolly Man Park",city:"Cupertino",bay:"Peninsula",category:"Playground",io:"Outdoor",notes:"Chalk wall, sand area",know:"Take chalk and sand toys",done:true},
+  {id:16,name:"McClellan Ranch",city:"Cupertino",bay:"Peninsula",category:"Trail/Farm",io:"Outdoor",notes:"Animals, creek, nice hike",know:"Take rain boots, sand toys, ball; can bike",done:true},
+  {id:17,name:"Rancho San Antonio",city:"Cupertino",bay:"Peninsula",category:"Trail/Farm",io:"Outdoor",notes:"Deer Hollow Farm is on the trail — hike up to it. Take hiking boots.",know:"Take hiking boots",done:true},
+  {id:18,name:"Willow Oaks Playground",city:"Cupertino",bay:"Peninsula",category:"Playground",io:"Outdoor",notes:"",know:"",done:true},
+  {id:19,name:"Foster City Library",city:"Foster City",bay:"Peninsula",category:"Library",io:"Indoor",notes:"",know:"",done:true},
+  {id:20,name:"Hidden Villa",city:"Los Altos Hills",bay:"Peninsula",category:"Farm",io:"Outdoor",notes:"",know:"",done:false},
+  {id:21,name:"Saratoga Library",city:"Los Altos",bay:"Peninsula",category:"Library",io:"Indoor",notes:"Indoor play area",know:"",done:false},
+  {id:22,name:"Billy Jones Train Ride",city:"Los Gatos",bay:"Peninsula",category:"Train",io:"Outdoor",notes:"",know:"Can bike; take park toys",done:true},
+  {id:23,name:"Saratoga Park",city:"Los Gatos",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:24,name:"Nealon Park",city:"Menlo Park",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:25,name:"Millbrae Central Park",city:"Millbrae",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:27,name:"IKEA Smaland",city:"Mountain View",bay:"Peninsula",category:"Play Area",io:"Indoor",notes:"",know:"",done:false},
+  {id:28,name:"Pyramid Park",city:"Mountain View",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"Trains pass by",know:"",done:true},
+  {id:29,name:"Shoreline Boat Ride",city:"Mountain View",bay:"Peninsula",category:"Water",io:"Outdoor",notes:"",know:"",done:false},
+  {id:30,name:"Mitchell Park Library",city:"Palo Alto",bay:"Peninsula",category:"Library",io:"Indoor",notes:"",know:"",done:true},
+  {id:31,name:"Palo Alto Children's Library",city:"Palo Alto",bay:"Peninsula",category:"Library",io:"Indoor",notes:"",know:"",done:true},
+  {id:32,name:"Palo Alto Zoo",city:"Palo Alto",bay:"Peninsula",category:"Zoo",io:"Outdoor",notes:"",know:"Look for animal feeding time",done:true},
+  {id:33,name:"Boulware Park",city:"Palo Alto",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:34,name:"Magical Bridge Playground",city:"Palo Alto",bay:"Peninsula",category:"Playground",io:"Outdoor",notes:"",know:"",done:true},
+  {id:35,name:"Rinconada Park Pool",city:"Palo Alto",bay:"Peninsula",category:"Pool",io:"Outdoor",notes:"",know:"",done:false},
+  {id:36,name:"Stanford Fountains",city:"Palo Alto",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:37,name:"Webb Ranch Stanford",city:"Palo Alto",bay:"Peninsula",category:"Farm",io:"Outdoor",notes:"Horse riding",know:"",done:false},
+  {id:38,name:"Redwood City Library",city:"Redwood City",bay:"Peninsula",category:"Library",io:"Indoor",notes:"",know:"",done:false},
+  {id:39,name:"Hop and Play",city:"San Bruno",bay:"Peninsula",category:"Play Area",io:"Indoor",notes:"",know:"",done:true},
+  {id:40,name:"Hiller Aviation Museum",city:"San Carlos",bay:"Peninsula",category:"Museum",io:"Indoor",notes:"Can spend 3-4 hrs",know:"Take food; look for event timings",done:true},
+  {id:41,name:"Beresford Park",city:"San Mateo",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:42,name:"Curiodyssey",city:"San Mateo",bay:"Peninsula",category:"Museum",io:"Indoor",notes:"",know:"",done:true},
+  {id:43,name:"Magic Mountain Park",city:"San Mateo",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"Can spend hours",know:"Take sand toys, ball; can bike",done:true},
+  {id:44,name:"Node Museum",city:"San Mateo",bay:"Peninsula",category:"Museum",io:"Indoor",notes:"",know:"",done:false},
+  {id:45,name:"Corn Palace Park",city:"Sunnyvale",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:46,name:"Serra Park",city:"Sunnyvale",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"Water and creek",know:"",done:true},
+  {id:47,name:"Gama Ride",city:"",bay:"Peninsula",category:"Rides",io:"Indoor",notes:"",know:"",done:false},
+  {id:48,name:"Hub Harley Goat Farm",city:"",bay:"Peninsula",category:"Farm",io:"Outdoor",notes:"",know:"",done:false},
+  {id:49,name:"Seven Seas Park",city:"",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:50,name:"Sky Kitchen",city:"",bay:"Peninsula",category:"Food",io:"Indoor",notes:"",know:"",done:true},
+  {id:51,name:"Hidden Star Apple Hill",city:"Camino",bay:"Sacramento",category:"Farm",io:"Outdoor",notes:"",know:"",done:false},
+  {id:52,name:"Elk Grove Oasis Park",city:"Elk Grove",bay:"Sacramento",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:53,name:"Sea Quest",city:"Folsom",bay:"Sacramento",category:"Aquarium",io:"Indoor",notes:"",know:"",done:false},
+  {id:54,name:"Roseville Utility Center",city:"Roseville",bay:"Sacramento",category:"Museum",io:"Indoor",notes:"",know:"",done:false},
+  {id:55,name:"Aircraft Museum",city:"Sacramento",bay:"Sacramento",category:"Museum",io:"Indoor",notes:"",know:"",done:false},
+  {id:56,name:"Train Museum",city:"Sacramento",bay:"Sacramento",category:"Museum",io:"Indoor",notes:"",know:"",done:false},
+  {id:57,name:"Hatchery Fish",city:"",bay:"Sacramento",category:"Nature",io:"Outdoor",notes:"",know:"",done:false},
+  {id:58,name:"Children's Creativity Museum",city:"San Francisco",bay:"SF",category:"Museum",io:"Indoor",notes:"",know:"",done:false},
+  {id:59,name:"Mountain Lake Park",city:"San Francisco",bay:"SF",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:60,name:"Ooey Gooey Events",city:"San Francisco",bay:"SF",category:"Sensory Play",io:"Indoor",notes:"",know:"",done:true},
+  {id:61,name:"Randall Museum",city:"San Francisco",bay:"SF",category:"Museum",io:"Indoor",notes:"",know:"",done:false},
+  {id:62,name:"SF Zoo",city:"San Francisco",bay:"SF",category:"Zoo",io:"Outdoor",notes:"",know:"",done:true},
+  {id:63,name:"Spirited Play Labs",city:"San Francisco",bay:"SF",category:"Play Area",io:"Indoor",notes:"Multiple locations; Belmont has outdoor",know:"",done:true},
+  {id:64,name:"International Waterfront",city:"San Francisco",bay:"SF",category:"Nature",io:"Outdoor",notes:"Free Sun & Mon till 5:30pm",know:"",done:false},
+  {id:65,name:"Dennis the Menace Playground",city:"Monterey",bay:"South",category:"Playground",io:"Outdoor",notes:"",know:"",done:false},
+  {id:66,name:"Discovery Museum",city:"Santa Cruz",bay:"South",category:"Museum",io:"Indoor",notes:"",know:"",done:false},
+  {id:67,name:"Gilroy Gardens",city:"Gilroy",bay:"South Bay",category:"Theme Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:68,name:"Legoland Milpitas",city:"Milpitas",bay:"South Bay",category:"Amusement",io:"Indoor",notes:"",know:"Wait until Zayan is 3 yrs old",done:false},
+  {id:69,name:"McCandless Park",city:"Milpitas",bay:"South Bay",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:70,name:"Morgan Hill Library",city:"Morgan Hill",bay:"South Bay",category:"Library",io:"Indoor",notes:"",know:"",done:false},
+  {id:71,name:"SJ Children's Museum",city:"San Jose",bay:"South Bay",category:"Museum",io:"Indoor",notes:"",know:"",done:true},
+  {id:72,name:"Berryessa Flea Market",city:"San Jose",bay:"South Bay",category:"Market",io:"Outdoor",notes:"Animals, pony, playground",know:"",done:false},
+  {id:73,name:"Clara's Junction",city:"San Jose",bay:"South Bay",category:"Food",io:"Indoor",notes:"",know:"",done:true},
+  {id:74,name:"Emma Prusch Park",city:"San Jose",bay:"South Bay",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:75,name:"Happy Hollow Zoo",city:"San Jose",bay:"South Bay",category:"Zoo",io:"Outdoor",notes:"",know:"",done:true},
+  {id:76,name:"Hathaway Park",city:"San Jose",bay:"South Bay",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:77,name:"Hellyer Playground",city:"San Jose",bay:"South Bay",category:"Playground",io:"Outdoor",notes:"Water features",know:"",done:false},
+  {id:78,name:"History Park",city:"San Jose",bay:"South Bay",category:"Museum",io:"Outdoor",notes:"",know:"",done:true},
+  {id:79,name:"Montague Park",city:"San Jose",bay:"South Bay",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:80,name:"Payne Ave Friendship Park",city:"San Jose",bay:"South Bay",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:81,name:"Plaza Cesar Chavez",city:"San Jose",bay:"South Bay",category:"Park",io:"Outdoor",notes:"Water fountain",know:"",done:true},
+  {id:82,name:"Funtropolis",city:"San Jose",bay:"South Bay",category:"Play Area",io:"Indoor",notes:"",know:"",done:false},
+  {id:83,name:"Kid Cafe",city:"San Jose",bay:"South Bay",category:"Play Area",io:"Indoor",notes:"",know:"",done:false},
+  {id:84,name:"Rotary Playground",city:"San Jose",bay:"South Bay",category:"Playground",io:"Outdoor",notes:"",know:"",done:false},
+  {id:85,name:"Strawberry Festival",city:"San Jose",bay:"South Bay",category:"Festival",io:"Outdoor",notes:"",know:"",done:false},
+  {id:86,name:"Rancho Ruben Rescue Farm",city:"",bay:"South Bay",category:"Farm",io:"Outdoor",notes:"",know:"",done:false},
+  {id:87,name:"Vasona Lake Country Park",city:"Los Gatos",bay:"South Bay",category:"Park",io:"Outdoor",notes:"Bike, boating, train, creek",know:"",done:true},
+  {id:88,name:"Santa Clara Library",city:"Santa Clara",bay:"South Bay",category:"Library",io:"Indoor",notes:"",know:"",done:false},
+  {id:89,name:"Central Park San Ramon",city:"San Ramon",bay:"Tri-Valley",category:"Park",io:"Outdoor",notes:"Also has waterpark",know:"",done:true},
+  {id:90,name:"Don Biddle Park",city:"Dublin",bay:"Tri-Valley",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:91,name:"Hagemann Ranch",city:"Livermore",bay:"East Bay",category:"Farm",io:"Outdoor",notes:"Usually open last Sunday of every month only",know:"Last Sunday of every month only",done:false},
+  {id:92,name:"May Nissen Park",city:"Livermore",bay:"Tri-Valley",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:93,name:"Boomer Amusement Park",city:"Livermore",bay:"East Bay",category:"Amusement",io:"Outdoor",notes:"",know:"",done:false},
+  {id:94,name:"Ken Mercer Park",city:"Pleasanton",bay:"Tri-Valley",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:95,name:"Matteo's Playground",city:"Concord",bay:"Tri-Valley",category:"Playground",io:"Outdoor",notes:"",know:"",done:false},
+  {id:96,name:"Mission Hills Park",city:"",bay:"Tri-Valley",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:97,name:"Rancho San Community Water Park",city:"",bay:"Tri-Valley",category:"Waterpark",io:"Outdoor",notes:"Has zip line",know:"",done:true},
+  {id:98,name:"Spirited Labs Belmont",city:"Belmont",bay:"Peninsula",category:"Play Area",io:"Both",notes:"Has outdoor space",know:"",done:true},
+  {id:99,name:"Lemons Farm",city:"Half Moon Bay",bay:"Half Moon Bay",category:"Farm",io:"Outdoor",notes:"",know:"",done:true},
+  {id:100,name:"Mission Ranch",city:"Carmel",bay:"Carmel",category:"Farm/Restaurant",io:"Outdoor",notes:"Sheep, animals, restaurant",know:"",done:false},
+  {id:101,name:"Swings and Wings",city:"Alameda",bay:"East Bay",category:"Play Area",io:"Indoor",notes:"",know:"Good for birthday party",done:false},
+  {id:102,name:"Tomo Tea",city:"Alameda",bay:"East Bay",category:"Café",io:"Indoor",notes:"",know:"",done:false},
+  {id:103,name:"Lawrence Hall of Science",city:"Berkeley",bay:"East Bay",category:"Museum",io:"Indoor",notes:"Some free days available — check website before visiting",know:"",done:true},
+  {id:104,name:"Habitot Children's Museum",city:"Berkeley",bay:"East Bay",category:"Museum",io:"Indoor",notes:"",know:"",done:true},
+  {id:105,name:"Tilden Park Little Farm",city:"Berkeley",bay:"East Bay",category:"Farm",io:"Outdoor",notes:"Check feeding times for cows and farm animals. Take lettuce and celery. Check if Anza pool is open in summer for swimming.",know:"",done:true},
+  {id:106,name:"Adventure Playground",city:"Berkeley",bay:"East Bay",category:"Playground",io:"Outdoor",notes:"Creative hands-on; nails and tools",know:"",done:false},
+  {id:107,name:"Totland Park",city:"Berkeley",bay:"East Bay",category:"Playground",io:"Outdoor",notes:"",know:"",done:false},
+  {id:108,name:"McDonald's Castro Valley",city:"Castro Valley",bay:"East Bay",category:"Food",io:"Indoor",notes:"",know:"",done:true},
+  {id:109,name:"Pixie Land",city:"Concord",bay:"East Bay",category:"Amusement",io:"Outdoor",notes:"",know:"",done:false},
+  {id:110,name:"Play All Day",city:"Danville",bay:"East Bay",category:"Play Area",io:"Indoor",notes:"Indoor playground",know:"",done:true},
+  {id:111,name:"Wallis Ranch Dublin Park",city:"Dublin",bay:"East Bay",category:"Park",io:"Outdoor",notes:"",know:"",done:false},
+  {id:112,name:"Public Market Emeryville",city:"Emeryville",bay:"East Bay",category:"Market/Food",io:"Indoor",notes:"Eating and play area",know:"",done:false},
+  {id:113,name:"Niles Train Depot",city:"Fremont",bay:"East Bay",category:"Train",io:"Outdoor",notes:"",know:"",done:true},
+  {id:114,name:"Cannery Park",city:"Hayward",bay:"East Bay",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:115,name:"Kennedy Park",city:"Hayward",bay:"East Bay",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:116,name:"Jump N Play",city:"Hayward",bay:"East Bay",category:"Play Area",io:"Indoor",notes:"",know:"",done:false},
+  {id:117,name:"Elevation LVK",city:"Livermore",bay:"East Bay",category:"Other",io:"Indoor",notes:"",know:"",done:true},
+  {id:118,name:"Bumblebee",city:"Newark",bay:"East Bay",category:"Play Area",io:"Indoor",notes:"",know:"",done:true},
+  {id:119,name:"Children's Fairyland",city:"Oakland",bay:"East Bay",category:"Amusement",io:"Outdoor",notes:"",know:"",done:true},
+  {id:120,name:"San Leandro Aquatic Center",city:"San Leandro",bay:"East Bay",category:"Pool",io:"Indoor",notes:"Swimming",know:"",done:false},
+  {id:121,name:"San Lorenzo Community Park",city:"San Lorenzo",bay:"East Bay",category:"Park",io:"Outdoor",notes:"",know:"",done:true},
+  {id:122,name:"Kidsplex",city:"San Ramon",bay:"East Bay",category:"Play Area",io:"Indoor",notes:"",know:"",done:false},
+  {id:123,name:"Lindsay Wildlife Experience",city:"Walnut Creek",bay:"East Bay",category:"Museum",io:"Indoor",notes:"",know:"",done:false},
+  {id:124,name:"Heather Farm Playground & Pool",city:"Walnut Creek",bay:"East Bay",category:"Playground",io:"Outdoor",notes:"",know:"",done:false},
+  {id:125,name:"Red Panda Indoor Play Space",city:"",bay:"East Bay",category:"Play Area",io:"Indoor",notes:"",know:"",done:true},
+  {id:126,name:"Your Next Brick Idea",city:"",bay:"East Bay",category:"Play Area",io:"Indoor",notes:"Trains; Sat/Sun only",know:"",done:false},
+  {id:127,name:"Mia's Dream Come True Playground",city:"",bay:"East Bay",category:"Playground",io:"Outdoor",notes:"",know:"",done:true},
+  {id:200,name:"Lavender Creek Farm",city:"",bay:"South Bay",category:"Farm",io:"Outdoor",notes:"",know:"",done:false},
+  {id:201,name:"Prescott Restaurant",city:"Oakland",bay:"East Bay",category:"Food",io:"Both",notes:"Has sand pit",know:"",done:false},
+  {id:202,name:"Alpine Park",city:"Burlingame",bay:"Peninsula",category:"Park",io:"Outdoor",notes:"Near Caltrain and Burlingame downtown, restaurants nearby",know:"",done:false},
+  {id:128,name:"Safari Run",city:"",bay:"",category:"Play Area",io:"Indoor",notes:"",know:"",done:true},
+  {id:129,name:"Whirlygig",city:"",bay:"",category:"Play Area",io:"Indoor",notes:"",know:"",done:true},
+  {id:130,name:"Jumping Bumpity",city:"",bay:"",category:"Play Area",io:"Indoor",notes:"",know:"",done:true},
+  {id:131,name:"Imagination City",city:"",bay:"",category:"Play Area",io:"Indoor",notes:"",know:"",done:true},
+  {id:132,name:"Jolly Roger",city:"",bay:"",category:"Play Area",io:"Indoor",notes:"",know:"",done:true},
+  {id:133,name:"Kidtopia",city:"",bay:"",category:"Play Area",io:"Indoor",notes:"",know:"",done:true},
+  {id:134,name:"La Petite Playhouse",city:"",bay:"",category:"Play Area",io:"Indoor",notes:"",know:"",done:false},
+  {id:135,name:"My Gym",city:"",bay:"",category:"Gymnastics",io:"Indoor",notes:"",know:"",done:false},
+  {id:136,name:"Parkside Aquatic Park",city:"",bay:"",category:"Pool",io:"Indoor",notes:"",know:"",done:false},
+  {id:137,name:"Garden to Table SV",city:"Silicon Valley",bay:"Peninsula",category:"Class",io:"Outdoor",notes:"May-Oct seasonal",know:"",done:false},
+];
+
+// Load from localStorage or use initial data
+function loadData() {
+  try {
+    const stored = localStorage.getItem(STORAGE_KEY);
+    if (stored) return JSON.parse(stored);
+  } catch(e) {}
+  return JSON.parse(JSON.stringify(initialData));
+}
+
+function saveData() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(places)); } catch(e) {}
+}
+
+let places = loadData();
+let showDone = true;
+let activeBay = 'All';
+let activeIO = 'All';
+
+// Build filter chips
+function buildChips() {
+  const bays = ['All', ...new Set(places.map(p => p.bay).filter(Boolean).sort())];
+  const ios = ['All', 'Indoor', 'Outdoor', 'Both'];
+  const bar = document.getElementById('chipsBar');
+  bar.innerHTML = bays.map(b =>
+    `<button class="chip${activeBay===b?' active':''}" onclick="setBay('${b}')">${b}</button>`
+  ).join('') + '<span style="width:8px;flex-shrink:0"></span>' +
+  ios.map(i =>
+    `<button class="chip${activeIO===i?' active':''}" onclick="setIO('${i}')">${i}</button>`
+  ).join('');
+}
+
+function setBay(b) { activeBay = b; applyFilters(); }
+function setIO(i) { activeIO = i; applyFilters(); }
+function toggleDone() {
+  showDone = !showDone;
+  document.getElementById('doneToggle').classList.toggle('active', !showDone);
+  applyFilters();
+}
+
+function applyFilters() {
+  buildChips();
+  const q = document.getElementById('searchInput').value.toLowerCase();
+  let filtered = places.filter(p => {
+    if (!showDone && p.done) return false;
+    if (activeBay !== 'All' && p.bay !== activeBay) return false;
+    if (activeIO !== 'All' && p.io !== activeIO) return false;
+    if (q && !p.name.toLowerCase().includes(q) && !p.city.toLowerCase().includes(q) && !p.notes.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  // Sort: bay → city → io
+  filtered.sort((a,b) => {
+    const bayA = a.bay||'zzz', bayB = b.bay||'zzz';
+    if (bayA !== bayB) return bayA.localeCompare(bayB);
+    const cityA = a.city||'zzz', cityB = b.city||'zzz';
+    if (cityA !== cityB) return cityA.localeCompare(cityB);
+    return (a.io||'').localeCompare(b.io||'');
+  });
+
+  // Update stats
+  const total = places.length;
+  const done = places.filter(p=>p.done).length;
+  document.getElementById('statTotal').textContent = total;
+  document.getElementById('statDone').textContent = done;
+  document.getElementById('statLeft').textContent = total - done;
+  document.getElementById('statBays').textContent = new Set(places.map(p=>p.bay).filter(Boolean)).size;
+  document.getElementById('visibleCount').textContent = filtered.length + ' of ' + places.length;
+
+  renderList(filtered);
+}
+
+function renderList(filtered) {
+  const container = document.getElementById('listContainer');
+  if (filtered.length === 0) {
+    container.innerHTML = '<div class="no-results">No places found 🗺️</div>';
+    return;
+  }
+
+  let html = '';
+  let lastBay = null;
+
+  filtered.forEach(p => {
+    if (p.bay !== lastBay) {
+      html += `<div class="section-label">${p.bay || 'Other'}</div>`;
+      lastBay = p.bay;
+    }
+    const ioClass = p.io === 'Indoor' ? 'indoor' : p.io === 'Outdoor' ? 'outdoor' : 'both';
+    const knowClass = p.done ? 'green' : '';
+    html += `
+    <div class="card${p.done?' done':''}" id="card-${p.id}">
+      <div class="card-inner">
+        <div class="check-circle" onclick="toggleDoneItem(${p.id})">
+          <svg width="12" height="10" viewBox="0 0 12 10" fill="none">
+            <path d="M1 5l3.5 3.5L11 1" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-name">${p.name}</div>
+          <div class="card-meta">
+            ${p.bay ? `<span class="tag bay">${p.bay}</span>` : ''}
+            ${p.city ? `<span class="tag city">${p.city}</span>` : ''}
+            ${p.io ? `<span class="tag ${ioClass}">${p.io}</span>` : ''}
+            ${p.category ? `<span class="tag category">${p.category}</span>` : ''}
+          </div>
+          ${p.notes ? `<div class="card-notes">${p.notes}</div>` : ''}
+          ${p.know ? `<div class="card-know ${knowClass}">💡 ${p.know}</div>` : ''}
+        </div>
+      </div>
+    </div>`;
+  });
+
+  container.innerHTML = html;
+}
+
+function toggleDoneItem(id) {
+  const p = places.find(x => x.id === id);
+  if (p) { p.done = !p.done; saveData(); applyFilters(); }
+}
+
+// Modal
+function openModal() { document.getElementById('modalOverlay').classList.add('open'); }
+function closeModal() { document.getElementById('modalOverlay').classList.remove('open'); clearForm(); }
+function closeModalOutside(e) { if (e.target === document.getElementById('modalOverlay')) closeModal(); }
+function clearForm() {
+  ['fName','fCity','fBay','fCategory','fIO','fNotes','fKnow'].forEach(id => {
+    document.getElementById(id).value = '';
+  });
+}
+
+function addPlace() {
+  const name = document.getElementById('fName').value.trim();
+  if (!name) { alert('Please enter a place name'); return; }
+  const newPlace = {
+    id: Date.now(),
+    name,
+    city: document.getElementById('fCity').value.trim(),
+    bay: document.getElementById('fBay').value,
+    category: document.getElementById('fCategory').value,
+    io: document.getElementById('fIO').value,
+    notes: document.getElementById('fNotes').value.trim(),
+    know: document.getElementById('fKnow').value.trim(),
+    done: false
+  };
+  places.push(newPlace);
+  saveData();
+  closeModal();
+  applyFilters();
+  // Flash the total count to confirm it updated
+  const el = document.getElementById('statTotal');
+  el.style.color = '#e8601c';
+  el.style.transform = 'scale(1.3)';
+  el.style.transition = 'all 0.3s';
+  setTimeout(() => { el.style.color = ''; el.style.transform = ''; }, 800);
+}
+
+// Init
+applyFilters();
+</script>
+</body>
+</html>
